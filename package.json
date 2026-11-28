@@ -38,7 +38,7 @@
     "format:check": "biome format ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@phosphor-icons/react": "^2.1.10",
     "@playwright/test": "^1.65.1",
     "@radix-ui/themes": "^3.3.0",
